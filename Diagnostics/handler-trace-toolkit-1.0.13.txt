@@ -1,0 +1,951 @@
+2026-12-14T16:28:33.2985930Z SESSION toolkit=1.0.13.0; maui=10.0.0.0
+2026-12-14T16:28:34.2323020Z shimmer sample#-1659690120 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=False
+2026-12-14T16:28:34.2708290Z shimmer sample#-1659690120 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=True
+2026-12-14T16:28:34.2720870Z shimmer sample#-1659690120 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=True
+2026-12-14T16:28:34.3491910Z shimmer sample#915731314 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.3814130Z shimmer sample#915731314 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.3821700Z shimmer sample#915731314 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.3901390Z shimmer sample#433698886 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.4091540Z shimmer sample#433698886 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4101790Z shimmer sample#433698886 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4188140Z shimmer sample#-2128123843 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.4342700Z shimmer sample#-2128123843 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4350530Z shimmer sample#-2128123843 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4412120Z shimmer sample#769830161 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.4556230Z shimmer sample#769830161 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4574100Z shimmer sample#769830161 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4641250Z shimmer sample#-1334873233 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.4810740Z shimmer sample#-1334873233 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4824310Z shimmer sample#-1334873233 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.4883450Z shimmer sample#-2129359196 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.5029260Z shimmer sample#-2129359196 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5045000Z shimmer sample#-2129359196 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5248560Z shimmer sample#-1925094945 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.5377940Z shimmer sample#-1925094945 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5384290Z shimmer sample#-1925094945 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5455730Z shimmer sample#265168957 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.5596270Z shimmer sample#265168957 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5605800Z shimmer sample#265168957 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5671500Z shimmer sample#-1760213340 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.5795960Z shimmer sample#-1760213340 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5804690Z shimmer sample#-1760213340 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5857800Z shimmer sample#706276616 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.5986360Z shimmer sample#706276616 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.5992800Z shimmer sample#706276616 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.6054530Z shimmer sample#-458097397 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.6190050Z shimmer sample#-458097397 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.6196690Z shimmer sample#-458097397 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.6248390Z shimmer sample#-1328490435 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:34.6378300Z shimmer sample#-1328490435 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.6385980Z shimmer sample#-1328490435 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-14T16:28:34.7259060Z shimmer sample#-1982273279 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:34.7497390Z shimmer sample#-1982273279 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:34.7504400Z shimmer sample#-1982273279 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:34.7944350Z shimmer sample#-2096797624 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:34.8127210Z shimmer sample#-2096797624 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:34.8133820Z shimmer sample#-2096797624 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:35.3727200Z shimmer sample#356011161 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:35.3914300Z shimmer sample#356011161 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:35.3922460Z shimmer sample#356011161 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:35.4214580Z shimmer sample#-2077512039 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:35.4403790Z shimmer sample#-2077512039 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:35.4410730Z shimmer sample#-2077512039 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-14T16:28:49.7925220Z native Appearing; handler=False; contentInTree=True; contentHandler=False
+2026-12-14T16:28:49.7935200Z shimmer constant-stock#1293703267 Appearing; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:49.7950150Z shimmer constant-reinsert#1316897758 Appearing; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:49.8225720Z native HandlerChanged; handler=True; contentInTree=True; contentHandler=True
+2026-12-14T16:28:49.8295390Z shimmer constant-stock#1293703267 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:49.8353790Z shimmer constant-stock#1293703267 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-14T16:28:49.8361030Z shimmer constant-stock#1293703267 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-14T16:28:49.8417400Z shimmer constant-reinsert#1316897758 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:49.8474130Z shimmer constant-reinsert#1316897758 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-14T16:28:49.8481930Z shimmer constant-reinsert#1316897758 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-14T16:28:50.1036330Z shimmer sample#-1659690120 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=False
+2026-12-14T16:28:50.1151930Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.1187090Z shimmer sample#-1659690120 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=False
+2026-12-14T16:28:50.1192610Z shimmer sample#-1659690120 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=SfCircularChart; contentHandler=False
+2026-12-14T16:28:50.1382090Z shimmer sample#-1982273279 changing old=True new=False; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1405900Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.1439290Z shimmer sample#-1982273279 before Syncfusion.OnHandlerChanged; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1445650Z shimmer sample#-1982273279 after Syncfusion.OnHandlerChanged; handler=False; active=True; children=0; contentInTree=False; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1532750Z shimmer sample#-2096797624 changing old=True new=False; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1555570Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.1596280Z shimmer sample#-2096797624 before Syncfusion.OnHandlerChanged; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1604630Z shimmer sample#-2096797624 after Syncfusion.OnHandlerChanged; handler=False; active=True; children=0; contentInTree=False; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1622580Z shimmer sample#356011161 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1644600Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.1673300Z shimmer sample#356011161 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1683750Z shimmer sample#356011161 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1704800Z shimmer sample#-2077512039 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1726400Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.1760030Z shimmer sample#-2077512039 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1775030Z shimmer sample#-2077512039 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=VerticalStackLayout; contentHandler=False
+2026-12-14T16:28:50.1845100Z shimmer sample#915731314 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.1869560Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.1912060Z shimmer sample#915731314 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.1917710Z shimmer sample#915731314 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.1948100Z shimmer sample#433698886 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.1970220Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2005210Z shimmer sample#433698886 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2009390Z shimmer sample#433698886 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2034880Z shimmer sample#-2128123843 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2063120Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2111790Z shimmer sample#-2128123843 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2115880Z shimmer sample#-2128123843 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2141710Z shimmer sample#769830161 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2164730Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2199910Z shimmer sample#769830161 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2207640Z shimmer sample#769830161 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2235720Z shimmer sample#-1334873233 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2261050Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2295190Z shimmer sample#-1334873233 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2299410Z shimmer sample#-1334873233 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2323980Z shimmer sample#-2129359196 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2472960Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2505680Z shimmer sample#-2129359196 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2509590Z shimmer sample#-2129359196 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2534120Z shimmer sample#-1925094945 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2559140Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2593360Z shimmer sample#-1925094945 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2599000Z shimmer sample#-1925094945 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2623470Z shimmer sample#265168957 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2644700Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2675590Z shimmer sample#265168957 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2679680Z shimmer sample#265168957 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2704500Z shimmer sample#-1760213340 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2727910Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2762490Z shimmer sample#-1760213340 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2767350Z shimmer sample#-1760213340 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2789770Z shimmer sample#706276616 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2810130Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2840960Z shimmer sample#706276616 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2844770Z shimmer sample#706276616 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2867950Z shimmer sample#-458097397 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2892670Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.2925820Z shimmer sample#-458097397 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2931700Z shimmer sample#-458097397 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2957540Z shimmer sample#-1328490435 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.2977240Z disconnect-stack sample:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Syncfusion.Maui.Toolkit.SfViewHandler.DisconnectHandler(LayoutView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler`2[[Microsoft.Maui.ILayout, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null],[Microsoft.Maui.Platform.LayoutView, Microsoft.Maui, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].OnDisconnectHandler(UIView platformView)
+   at Microsoft.Maui.Handlers.ViewHandler.OnDisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:50.3011680Z shimmer sample#-1328490435 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-14T16:28:50.3015850Z shimmer sample#-1328490435 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Grid; contentHandler=False
+2026-12-14T16:28:59.4793390Z native HandlerChanged; handler=False; contentInTree=True; contentHandler=True
+2026-12-14T16:28:59.4808740Z shimmer constant-stock#1293703267 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:59.4828150Z disconnect-stack constant-stock:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:59.4869590Z shimmer constant-stock#1293703267 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:59.4873470Z shimmer constant-stock#1293703267 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:28:59.4883810Z shimmer constant-reinsert#1316897758 changing old=True new=False; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:59.4900430Z disconnect-stack constant-reinsert:    at System.Environment.get_StackTrace()
+   at MauiDashboardRepro.Diagnostics.TracingShimmer.OnHandlerChanging(HandlerChangingEventArgs args) in <sample>/Diagnostics/TracingShimmer.cs:line 15
+   at Microsoft.Maui.Controls.Element.OnHandlerChangingCore(HandlerChangingEventArgs args)
+   at Microsoft.Maui.Controls.Element.SetHandler(IElementHandler newHandler)
+   at Microsoft.Maui.Controls.Element.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Controls.VisualElement.Microsoft.Maui.IElement.set_Handler(IElementHandler value)
+   at Microsoft.Maui.Handlers.ElementHandler.DisconnectHandler(Object platformView)
+   at Microsoft.Maui.Handlers.ElementHandler.Microsoft.Maui.IElementHandler.DisconnectHandler()
+   at Microsoft.Maui.ViewExtensions.DisconnectHandlers(IView view)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRootRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellSectionRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.RemoveRenderer(IShellSectionRenderer renderer)
+   at Microsoft.Maui.Controls.Platform.Compatibility.ShellItemRenderer.Dispose(Boolean disposing)
+   at Foundation.NSObject.Dispose() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSObject2.cs:line 315
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.DetachAndDispose(IShellItemRenderer renderer)
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.SetCurrentShellItemControllerAsync(IShellItemRenderer value)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<SetCurrentShellItemControllerAsync>d__70, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.AwaitTaskContinuation.<>c.<.cctor>b__17_0(Object state)
+   at System.Threading.Tasks.AwaitTaskContinuation.RunCallback(ContextCallback callback, Object state, Task& currentTask)
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.Run(Task task, Boolean canInlineContinuationTask)
+   at System.Threading.Tasks.Task.RunContinuations(Object continuationObject)
+   at System.Threading.Tasks.Task.FinishContinuations()
+   at System.Threading.Tasks.Task`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].TrySetResult(VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].SetExistingTaskResult(Task`1 task, VoidTaskResult result)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.SetResult()
+   at Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.WaitForTransitionOrCancellationAsync(Task transition, Task cancellation, ILogger logger)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1[[System.Threading.Tasks.VoidTaskResult, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Microsoft.Maui.Controls.Handlers.Compatibility.ShellRenderer.<WaitForTransitionOrCancellationAsync>d__62, Microsoft.Maui.Controls, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext()
+   at System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation.<>c.<.cctor>b__8_0(Object state)
+   at Foundation.NSAsyncSynchronizationContextDispatcher.Apply() in /Users/builder/azdo/_work/4/s/macios/src/Foundation/NSAction.cs:line 165
+   at UIKit.UIApplication.UIApplicationMain(Int32 argc, String[] argv, IntPtr principalClassName, IntPtr delegateClassName) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 65
+   at UIKit.UIApplication.Main(String[] args, Type principalClass, Type delegateClass) in /Users/builder/azdo/_work/4/s/macios/src/UIKit/UIApplication.cs:line 100
+   at MauiDashboardRepro.Program.Main(String[] args) in <sample>/Platforms/iOS/Program.cs:line 13
+2026-12-14T16:28:59.4926600Z shimmer constant-reinsert#1316897758 before Syncfusion.OnHandlerChanged; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-14T16:28:59.4930500Z shimmer constant-reinsert#1316897758 after Syncfusion.OnHandlerChanged; handler=False; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.4284320Z native HandlerChanged; handler=True; contentInTree=True; contentHandler=True
+2026-12-14T16:29:09.4333290Z shimmer constant-stock#1293703267 changing old=False new=True; handler=False; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.4353460Z shimmer constant-stock#1293703267 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.4359790Z shimmer constant-stock#1293703267 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.4409660Z shimmer constant-reinsert#1316897758 changing old=False new=True; handler=False; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.4428040Z shimmer constant-reinsert#1316897758 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.4434330Z shimmer constant-reinsert#1316897758 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.4470600Z shimmer constant-reinsert#1316897758 after diagnostic content reinsertion; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-14T16:29:09.5065510Z native Appearing; handler=True; contentInTree=True; contentHandler=True
+2026-12-14T16:29:09.5071110Z shimmer constant-stock#1293703267 Appearing; handler=True; active=False; children=0; contentInTree=False; content=Label; contentHandler=False
+2026-12-14T16:29:09.5074650Z shimmer constant-reinsert#1316897758 Appearing; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
