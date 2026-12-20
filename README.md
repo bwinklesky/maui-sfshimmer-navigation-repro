@@ -62,3 +62,19 @@ Both diagnostic versions built with zero errors. The template reports NuGet vuln
 Logs are saved by the app under `FileSystem.AppDataDirectory/handler-probe.log`. The snapshots above include disconnect call stacks.
 
 The content reinsertion experiment is **not a production workaround**: it only restores content and does not recreate the disposed shimmer drawable or validate loading animations. Production Precision Farms and Klyk source files were not changed during this experiment.
+
+## .NET 10 MAUI regression boundary
+
+The last passing MAUI release tested was **10.0.70**. The first failing release was **10.0.80**. Each build used .NET SDK 10.0.203, Xcode 26.3, Syncfusion Toolkit 1.0.13, and the same iPhone SE (3rd generation) iOS 26.3 x64 simulator. The test drove two Shell round trips from Lifecycle probe to Projects and back with `GoToAsync`.
+
+| MAUI Controls NuGet version | Unmodified shimmer on both returns |
+| --- | --- |
+| 10.0.20, 10.0.70 | Content retained |
+| 10.0.80, 10.0.100, 10.0.110 | Content absent |
+
+On 10.0.70, the same shimmer instance retains its handler and content. On 10.0.80, Shell disconnects its handler and the child count drops from one to zero during `SfShimmer.OnHandlerChanged()`. A handler attaches again on return with zero children. MAUI's iOS Shell cleanup changed to recursively disconnect child handlers in [dotnet/maui#35031](https://github.com/dotnet/maui/pull/35031).
+
+- [Passing MAUI 10.0.70 trace](Diagnostics/handler-trace-maui-10.0.70.txt)
+- [Failing MAUI 10.0.80 trace](Diagnostics/handler-trace-maui-10.0.80.txt)
+
+The trace startup banner records the MAUI assembly version `10.0.0.0` in both runs. The NuGet versions were verified in each build's restored assets. Use `-p:MauiVersion=10.0.70` or `-p:MauiVersion=10.0.80` with the build command above and repeat the same navigation manually.

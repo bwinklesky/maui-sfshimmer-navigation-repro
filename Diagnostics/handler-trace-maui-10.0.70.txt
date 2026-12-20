@@ -1,0 +1,74 @@
+2026-12-20T15:29:41.3195510Z SESSION toolkit=1.0.13.0; maui=10.0.0.0
+2026-12-20T15:29:42.2679750Z shimmer sample#-1369818663 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=False
+2026-12-20T15:29:42.3017430Z shimmer sample#-1369818663 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=True
+2026-12-20T15:29:42.3030080Z shimmer sample#-1369818663 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=SfCircularChart; contentHandler=True
+2026-12-20T15:29:42.3830180Z shimmer sample#57509131 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.4067930Z shimmer sample#57509131 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4074320Z shimmer sample#57509131 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4148260Z shimmer sample#2070992966 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.4278500Z shimmer sample#2070992966 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4286860Z shimmer sample#2070992966 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4349160Z shimmer sample#423408907 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.4480710Z shimmer sample#423408907 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4487700Z shimmer sample#423408907 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4560040Z shimmer sample#-1425284238 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.4684040Z shimmer sample#-1425284238 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4691450Z shimmer sample#-1425284238 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4777150Z shimmer sample#1041205718 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.4914210Z shimmer sample#1041205718 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4928050Z shimmer sample#1041205718 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.4981120Z shimmer sample#1114359872 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.5106720Z shimmer sample#1114359872 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5122920Z shimmer sample#1114359872 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5239980Z shimmer sample#-858041074 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.5434940Z shimmer sample#-858041074 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5441260Z shimmer sample#-858041074 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5495280Z shimmer sample#1608448882 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.5609350Z shimmer sample#1608448882 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5615710Z shimmer sample#1608448882 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5674800Z shimmer sample#462313127 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.5817660Z shimmer sample#462313127 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5823750Z shimmer sample#462313127 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5872790Z shimmer sample#-1740007357 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.5991400Z shimmer sample#-1740007357 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.5997690Z shimmer sample#-1740007357 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.6045980Z shimmer sample#-192453359 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.6156530Z shimmer sample#-192453359 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.6163130Z shimmer sample#-192453359 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.6234490Z shimmer sample#-1563811364 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Grid; contentHandler=False
+2026-12-20T15:29:42.6356240Z shimmer sample#-1563811364 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.6363610Z shimmer sample#-1563811364 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Grid; contentHandler=True
+2026-12-20T15:29:42.7236810Z shimmer sample#1967030130 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-20T15:29:42.7475510Z shimmer sample#1967030130 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:42.7481790Z shimmer sample#1967030130 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:42.7917980Z shimmer sample#1995829035 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-20T15:29:42.8080020Z shimmer sample#1995829035 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:42.8087440Z shimmer sample#1995829035 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:43.2987750Z shimmer sample#1539392522 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-20T15:29:43.3157190Z shimmer sample#1539392522 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:43.3165450Z shimmer sample#1539392522 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:43.3490910Z shimmer sample#481136233 changing old=False new=True; handler=False; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=False
+2026-12-20T15:29:43.3648750Z shimmer sample#481136233 before Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:43.3656610Z shimmer sample#481136233 after Syncfusion.OnHandlerChanged; handler=True; active=True; children=3; contentInTree=True; content=VerticalStackLayout; contentHandler=True
+2026-12-20T15:29:44.0016430Z native Appearing; handler=False; contentInTree=True; contentHandler=False
+2026-12-20T15:29:44.0029570Z shimmer constant-stock#462180512 Appearing; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-20T15:29:44.0033780Z shimmer constant-reinsert#-2118916255 Appearing; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-20T15:29:44.0296490Z native HandlerChanged; handler=True; contentInTree=True; contentHandler=True
+2026-12-20T15:29:44.0349250Z shimmer constant-stock#462180512 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-20T15:29:44.0395030Z shimmer constant-stock#462180512 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:44.0400680Z shimmer constant-stock#462180512 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:44.0442430Z shimmer constant-reinsert#-2118916255 changing old=False new=True; handler=False; active=False; children=1; contentInTree=True; content=Label; contentHandler=False
+2026-12-20T15:29:44.0490970Z shimmer constant-reinsert#-2118916255 before Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:44.0501330Z shimmer constant-reinsert#-2118916255 after Syncfusion.OnHandlerChanged; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:44.9398420Z MATRIX //probe
+2026-12-20T15:29:45.9650580Z MATRIX //projects
+2026-12-20T15:29:46.0287210Z native Appearing; handler=True; contentInTree=True; contentHandler=True
+2026-12-20T15:29:46.0292860Z shimmer constant-stock#462180512 Appearing; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:46.0296900Z shimmer constant-reinsert#-2118916255 Appearing; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:46.8389560Z MATRIX //probe
+2026-12-20T15:29:47.7233800Z MATRIX //projects
+2026-12-20T15:29:47.7787870Z native Appearing; handler=True; contentInTree=True; contentHandler=True
+2026-12-20T15:29:47.7794970Z shimmer constant-stock#462180512 Appearing; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:47.7799440Z shimmer constant-reinsert#-2118916255 Appearing; handler=True; active=False; children=1; contentInTree=True; content=Label; contentHandler=True
+2026-12-20T15:29:48.5887550Z MATRIX //probe
+2026-12-20T15:29:48.5892220Z MATRIX DONE
